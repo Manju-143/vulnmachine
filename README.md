@@ -50,7 +50,7 @@ Provide attribution to the original source and do not use this VM for malicious 
 
 
 # Contact & Feedback  
-If you find issues or have suggestions, feel free to raise an issue on this repo or contact the maintainer.  
+If you find issues or have suggestions, feel free to raise an issue on this repo.  
 Happy hacking and learning!
 
  
